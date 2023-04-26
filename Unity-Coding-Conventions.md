@@ -14,7 +14,7 @@ public class MyClassName
 ## Member Variables
 - All member variables of a class should be private.
 - Private member variables of a class are prepended with `m_`.
-- variables use camelcase formatted
+- variables use `camelcase` formatting
 
 ```c#
 public class MyClassName
