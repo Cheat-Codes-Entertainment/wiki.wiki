@@ -99,7 +99,7 @@ public void SomeFunction
 ```
 
 ## Static Variables
-- Static variables are prepended with 's_'
+- Static variables are prepended with `s_`
 
 ```c#
 public static int s_thisIsAStaticVariable;
