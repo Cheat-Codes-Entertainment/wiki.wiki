@@ -36,6 +36,7 @@ public class CharacterMovement : MuffinFactoryBehaviour
 ```
 
 > Bonus: The unity editor understands the `m_` convention and automatically drops it to display a human readable name when displaying the variable.
+> So `m_velocityMaxHorizontal` gets displayed as `Velocity Max Horizontal`
 
 ![Capture](https://user-images.githubusercontent.com/71674588/234448480-918e4ebf-0b5e-48ff-8e42-42d62ea4b310.JPG)
 
